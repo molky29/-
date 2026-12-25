@@ -1,0 +1,10 @@
+procedure CompareValues ;
+begin
+var a , b , diff : integer ;
+a := 15 ; 
+b := 42 ;
+if a < b then
+    diff := b - (8 + 1) ;
+else
+    diff := x - b ;
+end
